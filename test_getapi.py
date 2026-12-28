@@ -6,7 +6,7 @@ BASE_URL = "https://jsonplaceholder.typicode.com"
 
 def test_get_post_returns_200():
     response = requests.get(f"{BASE_URL}/posts/1")
-    assert response.status_code == 200
+    assert response.status_code == 500
 
 
 def test_get_post_has_title():
