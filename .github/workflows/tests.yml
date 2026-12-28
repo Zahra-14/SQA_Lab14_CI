@@ -23,4 +23,4 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run API tests
-        run: python -m pytest -v tests/test_getapi.py tests/test_postapi.py tests/test_extra.py
+        run: python -m pytest -v test_getapi.py test_postapi.py test_extra.py
